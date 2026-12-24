@@ -15,3 +15,8 @@
 | Gate resistor | 100 kΩ | 0805 | 1 | Pulls MOSFET gate low on outage | *TBD* |
 | Emergency LEDs | Bright white LEDs + resistors | 0805 / THT | 1–2 sets | Emergency lighting output | *TBD* |
 | On/off switch | Small slide switch | THT / SMD (verify part) | 1 | Manual cutoff between battery and light | *TBD* |
+1 × MCP73831, the "-2" version (charges to 4.20 V, the standard for Li-ion cells), SOT-23-5
+2 × 4.7 µF capacitors (0805)
+1 × 2 kΩ resistor (0805)
+1 × 470 Ω resistor (0805)
+1 × LED for charge status (0805 or 3 mm)
