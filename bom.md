@@ -16,5 +16,5 @@
 | Gate resistor | 100 kΩ | 0805 | 1 | Pulls MOSFET gate low on outage | *TBD* |
 | Emergency LEDs | Bright white LEDs + resistors (values TBD) | 0805 / THT | 1–2 sets | Emergency lighting output | *TBD* |
 | On/off switch | Small slide switch | THT / SMD (verify part) | 1 | Manual cutoff between battery and light | *TBD* |
-
+|USB4125-GF-A| Keystone 1042|  OS102011MS2QN1|
 Not on the board: 1 × protected 18650 Li-ion cell.
